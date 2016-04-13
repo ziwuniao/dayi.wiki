@@ -415,5 +415,7 @@
 ChangeLog：
 
 5wd2 Lyxn初级整理。列大标题等。
+
 5wd2 ziwuniao更新【认知偏差】等问题。
+
 5wd3 ziwuniao更新标题，删除边栏。感谢[ishanshan](https://github.com/OpenMindClub/Writer002/issues/130#issuecomment-209204704)
