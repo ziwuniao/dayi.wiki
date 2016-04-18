@@ -595,7 +595,9 @@ keynote这一部分还有一个要特别提醒大家的是要充分地动用各�
 
 - 6wd1 TineeOne 完成 #116 #117 #118 勘误。
 
-- 6wd0 ziwuniao 完成结业大作业BP 勘误。
+- 5wd2 Lyxn完成 #现场答疑 勘误。
+
+- 6wd0 ziwuniao 完成 #结业大作业BP 勘误。
 
 - 5wd6 TineeOne 完成 #115 #114 勘误。
 
